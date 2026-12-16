@@ -2,6 +2,14 @@
 
 AI model from scratch that learns to translate text
 
+### AI usage
+
+[![AI Assisted](https://www.aihonestybadge.com/badges/ai-assisted-small.svg)](https://www.aihonestybadge.com)
+
+AI used for:
+  - autocomplete line
+  - review written code
+
 ### setup
 
 Create virtual environment
