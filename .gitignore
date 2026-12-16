@@ -1,1 +1,8 @@
 .venv
+
+# training data
+# data/training/raw/ # keep raw data for reference
+data/training/processed/
+
+# code editor
+.vscode
