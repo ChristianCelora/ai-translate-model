@@ -4,5 +4,7 @@
 # data/training/raw/ # keep raw data for reference
 data/training/processed/
 
+**/__pycache__/
+
 # code editor
 .vscode
